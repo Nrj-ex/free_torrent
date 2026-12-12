@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Torrent — Android</title>
+<meta name="description" content="Бесплатный торрент-клиент для Android 10+. Выбор файлов, работа в фоне, загрузка по Wi-Fi. Без рекламы.">
+<link rel="icon" href="brand_icon.png">
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f7f7ed; color: #093e37; font: 17px/1.55 system-ui, sans-serif }
+body, a { color: #093e37 }
+a { text-underline-offset: .22em }
+a:hover { color: #078168 }
+header, main, footer { width: min(1120px, 90%); margin: auto }
+header, footer, nav, .brand { display:flex; align-items:center; justify-content:space-between; gap:20px }
+header, footer { padding: 24px 0; font-size: 15px }
+header { border-bottom: 1px solid #c8d6cd }
+.brand { gap:10px; font-size:21px; font-weight:800; letter-spacing:-.04em }
+.brand img { width:42px; border-radius:12px }
+button { cursor:pointer; padding:6px 14px; border:1px solid #99b3a5; border-radius:20px; font:inherit; background:none; color:inherit }
+main { display:grid; grid-template-columns: 1.15fr 1fr; gap:6%; align-items:center; padding:48px 0 }
+h1 { font-size:clamp(44px,5vw,76px); line-height:1.04; letter-spacing:-.05em; margin:.4em 0; text-wrap:balance }
+p { max-width: 46ch; color:#365a53 }
+.download { display:inline-flex; align-items:center; gap:15px; padding:16px 26px; border-radius:16px; background:#006655; color:white; text-decoration:none; font-weight:700; margin-top:12px }
+.download:hover { color:white; background:#084b40 }
+small { display:block; font-size:14px; margin:13px 0; color:#40635c }
+details { font-size:14px; margin-top:24px }
+summary { cursor:pointer }
+code { display:block; overflow-wrap:anywhere; max-width:42ch; margin-top:10px }
+figure { margin:0; border-radius:36px; display:grid; place-items:center; padding:36px 0; background:radial-gradient(#ffffff24 1px, transparent 1.5px) 0 0/19px 19px, #006655 }
+figure img { width:min(64%,250px); height:auto; border:7px solid #102f2c; border-radius:34px; box-shadow:0 20px 34px #003d32a6 }
+footer { border-top:1px solid #c8d6cd; flex-wrap:wrap }
+html[lang=ru] [lang=en], html[lang=en] [lang=ru] { display:none }
+@media(max-width:750px){
+  main { grid-template-columns:100%; gap:34px; padding:32px 0 }
+  header, footer { padding:16px 0; gap:12px; font-size:14px }
+  .brand { font-size:18px }
+  nav { gap:12px }
+  nav a { display:none }
+  h1 { font-size:clamp(39px,10vw,62px) }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="brand_icon.png" alt="">free_torrent</div>
+  <nav><a href="https://github.com/Nrj-ex/free_torrent/releases"><span lang="ru">Все версии</span><span lang="en">All releases</span></a>
+  <button id="switch" type="button">English</button></nav>
+</header>
+<main>
+  <section>
+    <div lang="ru">
+      <h1>Торрент-клиент для Android без рекламы</h1>
+      <p>Откройте файл .torrent и выберите, что скачать. Можно поставить на паузу отдельные файлы или сразу несколько раздач.</p>
+      <p>Выберите папку, включите загрузку только по Wi-Fi или разрешите передачу в фоне, когда экран заблокирован.</p>
+    </div>
+    <div lang="en">
+      <h1>Ad-free torrent client for Android</h1>
+      <p>Open a .torrent file and choose what to download. Pause individual files or manage several torrents at once.</p>
+      <p>Choose your download folder, limit transfers to Wi-Fi or keep downloading with the screen locked.</p>
+      <p>To switch to English, open settings and select English under Язык.</p>
+    </div>
+    <a class="download" href="https://github.com/Nrj-ex/free_torrent/releases/download/v1.5.0/free_torrent-1.5.0-release.apk"><span lang="ru">Скачать APK</span><span lang="en">Download APK</span><span aria-hidden="true">↓</span></a>
+    <small>1.5.0 · Android 10+ · <span lang="ru">68,5 МБ · Бесплатно</span><span lang="en">68.5 MiB · Free</span></small>
+    <details><summary>SHA-256</summary><code>531bd1df7defec605fd667f464fb5de6018bed7be99eaf4a59f11a8fa2efa5e0</code></details>
+  </section>
+  <figure><img id="screen" src="free-torrent-ru-settings.png" alt="Настройки Free Torrent"></figure>
+</main>
+<footer>
+  <a href="https://github.com/Nrj-ex/free_torrent">GitHub</a>
+  <a href="https://github.com/Nrj-ex/free_torrent/releases"><span lang="ru">История версий</span><span lang="en">Release history</span></a>
+  <a href="https://github.com/Nrj-ex/free_torrent/issues"><span lang="ru">Сообщить об ошибке</span><span lang="en">Report an issue</span></a>
+</footer>
+<script>
+const toggle = document.getElementById('switch')
+const preview = document.getElementById('screen')
+function showLanguage(lang) {
+  document.documentElement.lang = lang
+  toggle.textContent = lang === 'ru' ? 'English' : 'Русский'
+  preview.src = 'free-torrent-' + lang + '-settings.png'
+  preview.alt = lang === 'ru' ? 'Настройки Free Torrent' : 'Free Torrent settings'
+}
+toggle.onclick = () => showLanguage(document.documentElement.lang === 'ru' ? 'en' : 'ru')
+if (navigator.language.startsWith('en')) showLanguage('en')
+</script>
+</body>
+</html>
