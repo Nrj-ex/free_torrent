@@ -2,7 +2,7 @@
 
 Бесплатный BitTorrent-клиент для Android 10 и новее. Интерфейс на русском и английском языках, без рекламы и встроенных покупок.
 
-[Скачать APK 1.5.0](https://github.com/Nrj-ex/free_torrent/releases/download/v1.5.0/free_torrent-1.5.0-release.apk) · [Все версии](https://github.com/Nrj-ex/free_torrent/releases) · [Сообщить об ошибке](https://github.com/Nrj-ex/free_torrent/issues)
+[Скачать APK 1.5.0](https://github.com/Nrj-ex/free_torrent/releases/download/v1.5.0/free_torrent-1.5.0-release.apk) · [Все версии](https://github.com/Nrj-ex/free_torrent/releases) · [Канал в Telegram](https://t.me/free_torent) · [Сообщить об ошибке](https://github.com/Nrj-ex/free_torrent/issues)
 
 Откройте локальный файл `.torrent`, отметьте нужные файлы и нажмите **Скачать**. Чтобы добавить другие файлы из той же раздачи, откройте её снова. В настройках можно выбрать папку, ограничить загрузки сетью Wi-Fi, разрешить фоновую работу и продолжать раздачу после скачивания.
 
@@ -14,7 +14,7 @@ Free Torrent is an ad-free BitTorrent client for Android 10 and later. Open a lo
 
 To switch from Russian to English, tap the settings icon and choose **English** under **Язык**.
 
-[Download APK 1.5.0](https://github.com/Nrj-ex/free_torrent/releases/download/v1.5.0/free_torrent-1.5.0-release.apk) · [All releases](https://github.com/Nrj-ex/free_torrent/releases) · [Report an issue](https://github.com/Nrj-ex/free_torrent/issues)
+[Download APK 1.5.0](https://github.com/Nrj-ex/free_torrent/releases/download/v1.5.0/free_torrent-1.5.0-release.apk) · [All releases](https://github.com/Nrj-ex/free_torrent/releases) · [Telegram channel](https://t.me/free_torent) · [Report an issue](https://github.com/Nrj-ex/free_torrent/issues)
 
 ## SHA-256 · 1.5.0
 
