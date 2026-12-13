@@ -71,12 +71,18 @@ html[lang=ru] [lang=en], html[lang=en] [lang=ru] { display:none }
   <a href="https://github.com/Nrj-ex/free_torrent">GitHub</a>
   <a href="https://github.com/Nrj-ex/free_torrent/releases"><span lang="ru">История версий</span><span lang="en">Release history</span></a>
   <a href="https://github.com/Nrj-ex/free_torrent/issues"><span lang="ru">Сообщить об ошибке</span><span lang="en">Report an issue</span></a>
+  <a href="documents.html#terms"><span lang="ru">Соглашение</span><span lang="en">Terms of use</span></a>
+  <a href="documents.html#privacy"><span lang="ru">Конфиденциальность</span><span lang="en">Privacy policy</span></a>
+  <a href="documents.html#rights"><span lang="ru">Правообладателям</span><span lang="en">Rights holders</span></a>
 </footer>
 <script>
 const toggle = document.getElementById('switch')
 const preview = document.getElementById('screen')
 function showLanguage(lang) {
   document.documentElement.lang = lang
+  for (const link of document.querySelectorAll('footer a[href^="documents.html"]')) {
+    link.hash = '#' + (lang === 'en' ? 'en-' : '') + link.hash.replace(/^#(en-)?/, '')
+  }
   toggle.textContent = lang === 'ru' ? 'English' : 'Русский'
   preview.src = 'free-torrent-' + lang + '-settings.png'
   preview.alt = lang === 'ru' ? 'Настройки Free Torrent' : 'Free Torrent settings'
